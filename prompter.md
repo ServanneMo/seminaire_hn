@@ -1,4 +1,4 @@
-## Prompter l'écriture et la création
+## Prompter 
 
 ### Enjeux épistémologiques, éthiques, communicationnels
 
@@ -31,141 +31,27 @@
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
-### Effacer l'impression de la technique : les mutations de la recherche numérique
-
-Le prompt n'est que la dernière évolution d'une mutation progressive de nos procédures de recherche dans des bases de données numériques. L'informatisation de l'information (catalogues de bibliothèques, Web, etc.) a posé depuis la seconde moitié du XXe siècle des défis majeurs en terme de _cherchabilité_ et de _trouvabilité_. 
-
-<!-- .element: style="font-size:1.4rem; text-align:justify" -->
-
-
-===
-Base de données: ensemble de centaines de milliers de références. Comment s'y retrouver ? Comment mener des recherches efficaces ? Comment trouver ? 
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-Les recherches modélisées avec les opérateurs booléens
-
-![](img/moteur-europresse.png)<!-- .element: style="width:55%;float:right;margin-right:-1em;" -->
-
->(moteurs de recherche OR Google OR Bing) AND (éducation OR apprentissage) NOT (publicité OR marketing)
-
-<!-- .element: style="width:45%;float:left;margin-left:-1em; font-size:1.3rem; text-align:justify" -->
-
-
-===
-
-
-
-Opérateurs Booléens : Les opérateurs booléens sont des mots utilisés pour établir des relations logiques entre des termes de recherche dans des bases de données et des moteurs de recherche. Ils permettent de préciser et d'affiner les résultats d'une recherche. Les principaux opérateurs sont :
-
-AND : Retrouve des documents contenant tous les termes spécifiés. Par exemple, "chat AND chien" affichera uniquement les documents contenant à la fois "chat" et "chien".
-
-OR : Retrouve des documents contenant au moins un des termes spécifiés. Par exemple, "chat OR chien" affichera les documents contenant "chat", "chien", ou les deux.
-
-NOT : Exclut des documents contenant un terme spécifique. Par exemple, "chat NOT chien" affichera les documents contenant "chat" mais pas "chien".
-
-Explication de la requête
-
-- (moteurs de recherche OR Google OR Bing) : on cherche des documents qui parlent des moteurs de recherche en général, ou spécifiquement de Google ou Bing.
-- AND (éducation OR apprentissage) : Cela précise que tu veux uniquement des documents qui traitent de l'éducation ou de l'apprentissage en lien avec les moteurs de recherche.
-- NOT (publicité OR marketing) : Cela exclut les documents qui parlent de publicité ou de marketing, afin de te concentrer sur des aspects éducatifs.Résultat attenduCette requête te permettra de trouver des articles, des études ou des ressources qui examinent comment les moteurs de recherche influencent l'éducation et l'apprentissage, tout en évitant ceux qui se concentrent sur les aspects commerciaux.
-
-Ces compétences en recherche documentaires étaient encore enseignées il y a 10 ans dans n'importe quel cursus de licence. Elles permettent de sensibiliser à la logique informatique.
-
-George Boole (1815-1864) était un mathématicien et logicien britannique qui a développé une forme d'algèbre, maintenant connue sous le nom d'algèbre booléenne. Cette algèbre repose sur des valeurs binaires (vrai ou faux) et utilise les mêmes principes que les opérateurs mentionnés ci-dessus. Les travaux de Boole ont été fondamentaux pour le développement de la logique moderne et ont influencé les systèmes de recherche documentaire en permettant l'utilisation de ces opérateurs pour structurer les requêtes de manière logique et systématique.
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-Les requêtes pré-enregistrées de Google
-
-![](img/google-recherche-suggestions.png)<!-- .element: style="width:55%;float:right;margin-right:-1em;" -->
-
-L'essor des moteurs de recherche comme Google a facilité l'accès à l'information, mais cela a également conduit à une diminution des compétences traditionnelles en recherche documentaire.
-
-<!-- .element: style="width:45%;float:left;margin-left:-1em; font-size:1.3rem; text-align:justify" -->
-
-
-===
-
-Le développement des moteurs de recherche grand public, comme Google, a proposé un premier éloignement avec cette compétence documentaire. 
-
-Google présente une interface simple, sans les multiples paramètres, et nous engage à poser uniquement les mots-clés de notre question, sans générer de filtres. 
-
-Peu à peu, Google a même ajouté une fonctionnalité de saisie automatique et des suggestions basées sur des recherches populaires diminuent la nécessité de savoir comment structurer une requête efficace.
-
-Google a construit des algorithmes avancés analysent le contexte et l'intention derrière les requêtes, ce qui signifie que les utilisateurs obtiennent souvent des résultats pertinents sans avoir à formuler des recherches complexes.
-
-Les suggestions de requêtes sur Google sont le résultat d'une combinaison d'algorithmes de prédiction, d'historique personnalisé, d'analyses des tendances, d'une compréhension contextuelle et d'apprentissage automatique. Cela permet à Google d'offrir une expérience de recherche plus fluide et pertinente.
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-Les prompts : de la recherche à la génération d'informations 
-
-
->La science du « prompt » vient ainsi en partie d’une illusion, celle de pouvoir correctement contrôler un modèle à plusieurs milliers de paramètres. Or les modèles d’IA génératives fonctionnent comme des «&nbsp;boîtes noires&nbsp;» : lorsque nous entrons un prompt, nous ne pouvons pas être certains de ce que la machine va nous retourner.
-
-<!-- .element: style="font-size:1.4rem; text-align:justify" -->
-
-
->Adrien Tallent, « "L’envers des mots" : Prompt », *The Conversation*, 2024.
-
-<!-- .element: style="font-size:1.4rem; text-align:right" -->
-
-===
-
-La particularité des IAG et des outils comme ChatGPT, c'est qu'ils instaurent un degré supplémentaire de simplicité dans la "requête", en effaçant tout enjeu de modélisation de la requête.
-
-L'IAG engage une conversation comme on pourrait le faire avec un documentaliste ou un libraire, mais presque en pire, car on n'est pas dans une conversation spécialisée.
-
-Derrière cette apparente discussion, la réponse à un prompt est statistique : le modèle d’IA générative prédit ce que pourrait être la réponse la plus plausible au regard de sa base d’entraînement et la génère. Cette caractéristique a inspiré la critique adressée notamment par la chercheuse Emily Bender aux ancêtres de ChatGPT qui ne seraient dès lors que des « perroquets stochastiques » (cad aléatoire). 
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-Le prompt : les illusions d'une recherche en langage naturel
-
-![](img/parrots.png)<!-- .element: style="width:45%;float:right;margin-right:-1em;" -->
-
->We have to account for the fact that our perception of natural language text, regardless of how it was generated, is mediated by our own linguistic competence and our predisposition to interpret communicative acts as conveying coherent meaning and intent, whether or not they do [89, 140]. The problem is, if one side of the communication does not have meaning, then the comprehension of the implicit meaning is an illusion arising from our singular human understanding of language (independent of the model).
-
-<!-- .element: style="width:45%;float:left;margin-left:-1em; font-size:1.3rem; text-align:justify" -->
-
-
-===
-
-Dernière étape d'un jeu de l'imitation qui nous fait plonger dans l'illusion de la compréhension. 
-
->Nous devons tenir compte du fait que notre perception d’un texte en langage naturel, quelle que soit la manière dont il a été généré, est influencée par notre propre compétence linguistique et par notre tendance à interpréter les actes de communication comme véhiculant un sens et une intention cohérents, qu’ils le fassent ou non [89, 140]. Le problème est que, si l’un des aspects de la communication n’a pas de sens, alors la compréhension du sens implicite est une illusion découlant de notre compréhension humaine singulière du langage (indépendamment du modèle).
-
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
 ### Le _prompt art_ en débat
 
 <iframe width="860" height="615" src="https://www.youtube.com/embed/fs4ZMcPOHT4?si=ieTRsL3qcvtrzz8c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
-#### Un bon prompteur fait-il de nous un bon créateur ?
+#### Être un bon prompteur fait-il de nous un bon créateur ?
+* Qui est l'"Auteur" d'une oeuvre générée par IA ?
+* Prompter et entraîner un llm peuvent-ils être considérés comme des compétences artistiques ?
+* Un llm est-il un outil comme un autre (écologie, éthique, etc.) ?
+* Une nouvelle forme artistique encore mal comprise (le précédent photographique) ?
+
+* **L'art, c'est quoi ?**
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
-![](img/mathis-Foret.png)<!-- .element: style="width:55%;float:right;margin-right:-1em;" -->
+Le renouveau du débat esthétique
 
-
->Alors qu’il n’est pas illustrateur, il l’a réalisé par l’usage d’une intelligence artificielle (I.A.) dédiée à l’illustration. C’est une expérience artistique et technologique qui s’inscrit pour Jiri Benovsky dans la continuité de son travail philosophique innovant sur les voies de l’esprit humain à l’ère du numérique. 
-
-<!-- .element: style="width:45%;float:left;margin-left:-1em; font-size:1.3rem; text-align:justify" -->
 
 
 ===
-
-Collaborateur scientifique à l’Université de Genève (Suisse), le philosophe Jiri Benovsky est spécialiste en métaphysique, en philosophie de l’esprit et en esthétique. Mathis et la Forêt des possibles est son premier album jeunesse. Alors qu’il n’est pas illustrateur, il l’a réalisé par l’usage d’une intelligence artificielle (I.A.) dédiée à l’illustration. C’est une expérience artistique et technologique qui s’inscrit pour Jiri Benovsky dans la continuité de son travail philosophique innovant sur les voies de l’esprit humain à l’ère du numérique. 
-
-
-Collaboration entre les PUR et la maison d'édition Locus Solus
-
-
-Tout est dit : qu'est-ce que c'est que le geste de création ?  
 
 
 Tension dans l'histoire de la création, entre une approche technique de l'art qui voit le talent comme la maîtrise d'outils et de savoirs faire, et une approche "esthétisante" qui verrait le talent comme un don.
@@ -179,8 +65,116 @@ Du côté de la technique : aristote et la Tragédie, les Beaux-arts en peinture
 
 Tout cela pour dire que ce qui va relever de l'art du prompt renvoie à un ce vieux débat, sur les conditions et les compétences pour mériter le statut d'artiste.
 
-Le prompt ne pourrait être qu'un problème conceptuel (on se l'est déjà posée avec l'art contemporain quand Duchamp signait un pissotière), mais s'y ajoute la question des données.
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
+Le prompt ne pourrait être qu'un problème conceptuel (on se l'est déjà posée avec l'art contemporain quand Duchamp signait un pissotière), mais s'y ajoute la question de la construction des LLM : sur quelles données (droits, biais) ? Comment ? Par qui ? 
+
+===
+
+Le prompt ne pourrait être qu'un problème conceptuel (on se l'est déjà posée avec l'art contemporain quand Duchamp signait un pissotière), mais s'y ajoute la question de la construction des LLM : sur quelles données (droits, biais) ? Comment ? Par qui ? 
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+
+### La problématique des données & des modèles entraînés
+S'il est vrai que l'on a toujours travaillé de manière outillée, est-ce qu'une IA est un outil comme un autre ? Concrètement, les LLM ou VLM utilisés par les IAG ont été entraînés avec des données protégées par le droit d’auteur. OPenAI le reconnaît lui-même dans une série de publications sur le sujet. 
+
+
+===
+
+S'il est vrai que l'on a toujours travaillé de manière outillée, est-ce qu'une IA est un outils comme un autre ?
+
+Une IAG, de par son modèle, se nourrit des création préexistantes. 
+
+D,où viennent les données du modèle.
+Une IA générative a besoin de modèle : les LLM, dans le cas de la génération de texte, ou les modèles de diffusion pour génération image à partir de texte.
+
+Ces modèles entraînés sont entraînés sur les données numériques. Les vôtres, mais également certaines données produites par des créateurs, et qui sont sous le droit de la propriété intellectuelle. 
+
+Du côté des artistes et créateurs, on craint donc l'accaparement de la propriété intellectuelle, baffouée par les modèles. 
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+
+## Une communauté artistique divisée
+* La voie de l'expérimentation : un usage assumé, pour un projet artistique plus ou moins réussi
+* La voie du refus : un combat contre l'usage des IA, pour des raisons à la fois esthétiques, sociales, environnementales, politiques
+* La voie des pratiques "discrètes" : un usage dissimulé, qui démontre l'adoption de certains de ces outils au quotidien (cf. la polémique Thélyson Orélien)
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+## Quelques cas d'étude
+* *Mathis et la forêt des possibles* : projet en recherche-création (2023)
+* *Jésus*, Ravallec (d'après Petitfils) (2023)
+* La position de la Ligue des auteurs pro
+* Les prompts de Sébastien Bailly (2024)
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+![](img/mathis-Foret.png)<!-- .element: style="width:55%;float:right;margin-right:-1em;" -->
+
+
+>Alors qu’il n’est pas illustrateur, il l’a réalisé par l’usage d’une intelligence artificielle (I.A.) dédiée à l’illustration. C’est une expérience artistique et technologique qui s’inscrit pour Jiri Benovsky dans la continuité de son travail philosophique innovant sur les voies de l’esprit humain à l’ère du numérique. 
+
+<!-- .element: style="width:45%;float:left;margin-left:-1em; font-size:1.3rem; text-align:justify" -->
+
+
+===
+
+Le premier projet sur lequel je vais revenir est *Mathis ou la forêt des possibles* de Jiri Benovsky, publié en 2023. Ouvrage pour enfant, un conte philosophique. 
+
+La particularité, c'est qu'on est dans un projet en recherche-création : Collaboration entre les PUR et la maison d'édition Locus Solus
+
+
+Collaborateur scientifique à l’Université de Genève (Suisse), le philosophe Jiri Benovsky est spécialiste en métaphysique, en philosophie de l’esprit et en esthétique. Mathis et la Forêt des possibles est son premier album jeunesse. Alors qu’il n’est pas illustrateur, il l’a réalisé par l’usage d’une intelligence artificielle (I.A.) dédiée à l’illustration. C’est une expérience artistique et technologique qui s’inscrit pour Jiri Benovsky dans la continuité de son travail philosophique innovant sur les voies de l’esprit humain à l’ère du numérique. 
+
+
+Tout est dit : le projet de cette oeuvre, c'est se demander : qu'est-ce que c'est que le geste de création ? 
+
+Projet de recherche-création : l'auteur revient sur sa démarche (explicitée dès la couverture), dans une longue postface.
+
+J'en lis qq passages.
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+![](img/mathisEtLaForetDesPossibles.png)
+
+===
+
+Esthétiquement : bof. 
+- pb de cohérence : le petit gaçon change de visage
+- pb de figement : très peu d'expressivité
+- représentation femme : maigre ->biais d'une certaine féminité
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+>Moyennant un certain nombre d'essais, d'ajustement, et de savoir-faire à l'utilisation de cette IA, les images créées par Midjourney ont une authentique valeur esthétique. Elles sont belles. Elles sont, parfois, magnifiques. Elles expriment de l'émotion. En tant qu'images, si on laisse de côté leur processus de production, je ne vois aucune raison de les disqualifier en tant qu'entités artistiques. (Jiri Benovsky)
+
+===
+
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+Qu'est-ce qu'une image "magnifique" ?
+Qu'est-ce qu'une image qui "exprime de l'émotion" ?
+
+"si on laisse de côté leur processus de production"... 
+
+===
+
+Le passage soutient que la valeur esthétique tient à l’image telle qu’on la perçoit, non à la manière dont elle a été produite : c'est le sens de la proposition ("si on laisse de côté leur processus de production"... 
+), mais aussi de l'adjectif "magnifique", qui pose un jugement de valeur sans aucun argument esthétique. Cela revient à adopter une position formaliste ou perceptuelle. Cette posture est tout à fait valable en soit, mais elle s’oppose aux positions qui font de l’intention, de l’histoire de production ou de l’acte créateur une condition de l’œuvre. 
+
+
+Tout le vocabulaire de l’émotion et de la beauté (es termes « belles », « magnifiques », « expriment de l’émotion ») sont ceux d’une esthétique de la réception, qui n'est pas interdite ni dénuée de fondements théoriques, mais qui est en plus ici de bas étage : la théorie de la réception repose aussi sur une capacité à lire, analyser, comparer les images que l'on a vue. Bref, sur une culture visuelle et une grammaire de la lecture. 
+
+Benovsky traite ici la beauté comme une propriété de l’image que l’on constate, alors que la tradition y voit un jugement fondé sur des critères (qui sont discutables, mais qui sont là). Chez Kant par exemple, le jugement de goût est subjectif (il se fonde sur le sentiment du sujet) mais il prétend à l’universalité : « c’est beau » ne veut pas dire « cela me plaît ». Il faut donc des raisons : des juges expérimentés, qui comparent et ont de la pratique. On peut évidemment critiquer cela : Bourdieu (*La Distinction*) a démontré que le « magnifique » est lui-même socialement situé : dire qu’une image est belle, c’est aussi mobiliser des catégories de goût apprises.
+
+Ici, le juge est aussi l’auteur, qui a fait les essais et choisi parmi les résultats. En mettant entre parenthèses le processus de production, il écarte l’objet même du débat. L’argument est valide dans son cadre, mais il suppose ce que les adversaires contestent : qu’on puisse dissocier l’image de son origine.
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
@@ -192,7 +186,14 @@ Le prompt ne pourrait être qu'un problème conceptuel (on se l'est déjà posé
 
 ===
 
-Projet de recherche-création : l'auteur revient sur sa démarche (explicitée dès la couverture), dans une longue postface.
+Cet extrait déplace le débat : il présente les objections à l’IA comme une version actualisée de l’objection à la photographie -- un art "moyen" qui a été longtemps en mal de légitimation, d'abord au XIXe siècle avec de farouches opposants (comme Baudelaire) qui oppose la techique photographique à l'art du dessin ou de la peinture. Puis photographie lentement reconnue au XXe : depuis les années 1970, elle intègre les musées. 
+
+L’analogie est motivée par le caractère "automatisé" qui préside à la photographie et à l'IA. Cette analogie est séduisante mais fragile : une photo est une technique de captation de la nature ; une image générée par IA est une technique de génération qui prend racine non pas dans le réel ou la nature, mais dans un stock d'images déjà existantes.
+
+Benjamin soutenait que la question « la photographie est-elle un art ? » était mal posée, car elle laissait de côté la manière dont la photographie transformait la nature même de l’art. On pourrait appliquer cela à l’IA : le plus intéressant n’est peut-être pas de décider si ses images sont de l’art, mais ce que la génération change à ce qu’est créer, choisir, juger.
+
+Par ailleurs, un mot sur la fausse objection « l’art, c’est de l’effort » : c'est une caricature. Presque personne ne défend cette thèse en esthétique, et l’histoire de l’art l’a réfutée depuis longtemps : Duchamp avec les ready-mades.
+
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
@@ -203,6 +204,159 @@ Projet de recherche-création : l'auteur revient sur sa démarche (explicitée d
 >Jiri Benovsky, *Mathis ou la Forêt des possibles*
 
 <!-- .element: style="font-size:1.4rem; text-align:right" -->
+
+===
+
+Effort comme plaisir : argument de l'artisanat. 
+
+Ici, essentialisation : travailler avec une IA, ça peut être travailler les LLM, et donc être compliqué. 
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+### "L'IA et l'homo sapiens"
+
+>C'est à nous de nous adapter. S'il devient "trop facile" de créer des illustrations et dessins pour une bande dessinée grâce à l'usage de ces nouvelles technologies, alors la valeur de cette création doit se trouver ailleurs. 
+
+>Jiri Benovsky, *Mathis ou la Forêt des possibles*
+
+<!-- .element: style="font-size:1.4rem; text-align:right" -->
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+#### *Jésus*, Vincent Ravalec
+
+![](img/jesus.jpeg)<!-- .element: style="width:45%;float:right;margin-right:-1em;" -->
+![](img/jesus-couv.jpeg)<!-- .element: style="width:35%;float:left;margin-right:-1em;" -->
+
+===
+
+Exemple 2 : Ravalec. 
+
+Vincent Ravalec est un écrivain, réalisateur, scénariste, éditeur, et producteur français 
+
+Adaptation en BD de Jésus de Jean-Christian Petitfils
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+![](img/ravallec-lemonde.png)
+
+===
+
+Ravalec a pris parti pour l'IA, par exemple avec cette tribune dans Le Monde
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+Mon sentiment est que nous sommes face à un moment important. Il serait judicieux pour les artistes de s’emparer des potentialités hallucinantes permises par notre civilisation (qui a commencé le jour où l’un de nos ancêtres a trouvé plus pratique de tailler un silex pour s’en faire un outil plutôt que de servir uniquement de sa main, et ma foi, cela a donné ce que nous sommes, pour le pire comme le meilleur). 
+
+<!-- .element: style="width:45%;float:left;margin-left:-1em; font-size:1.4rem; text-align:justify" -->
+
+![](img/ravallec-lemonde.png)<!-- .element: style="width:45%;float:right;margin-right:-1em;" -->
+
+
+===
+
+Mon sentiment est que nous sommes face à un moment important. Il serait judicieux pour les artistes de s’emparer des potentialités hallucinantes permises par notre civilisation (qui a commencé le jour où l’un de nos ancêtres a trouvé plus pratique de tailler un silex pour s’en faire un outil plutôt que de servir uniquement de sa main, et ma foi, cela a donné ce que nous sommes, pour le pire comme le meilleur). 
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+![](img/ravalec.png)
+
+===
+
+Présentation de l'éditeur : 
+Utilisant les dernières découvertes archéologiques et les acquis de l’exégèse biblique, Jean-Christian Petitfils reconstitue le plus exactement possible cette vie du « Jésus de l’histoire » qui permet de mieux comprendre le « Christ de la foi ».
+
+Ce livre, destiné à un large public, est la version courte de l’ouvrage de référence du même auteur, paru en 2011. Mis en page et présenté sous forme de « récit graphique » par Vincent Ravalec, il a l’originalité d’être la première vie de Jésus illustrée par l’intelligence artificielle.
+
+BDD : que des tableaux de la renaissance
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+<!-- .slide: data-background-video="img/la-place-de-lia-dans-la-creation_tJIhroM5.mp4" data-background-size="contain" -->
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+
+#### Constituer et entraîner un VML : un geste technique, un geste auctorial ?
+* Constituer son modèle et l'entraîner : la réalité des pionniers
+* Le développement vers des outils grand public menace de faire disparaître la technicité
+
+===
+
+Les modèles vision-langage (VLM) sont des modèles d’intelligence artificielle (IA) qui associent des capacités de vision par ordinateur et de traitement automatique du langage naturel (NLP).
+
+Les VLM apprennent à mapper les relations entre les données textuelles et les données visuelles telles que les images ou les vidéos, ce qui permet à ces modèles de générer du texte à partir d’entrées visuelles ou de comprendre des prompts en langage naturel dans le contexte d’informations visuelles.
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+### La réaction des illustrateurs de la ligue des auteurs professionnels
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+
+>En l’état actuel, c’est tout le modèle économique de la création qui est en danger. Si la propriété intellectuelle peut se voir accaparée, comme c’est le cas aujourd’hui, à travers les intelligences artificielles génératrices de contenus, le préjudice est totalement hors de proportion puisqu’il remet en cause la valeur même de la propriété intellectuelle. Les propriétaires de certaines bases de données ou le PDG de Stable Diffusion exposent d’ailleurs clairement leur objectif de nuire au modèle de la propriété intellectuelle.
+
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
+
+>Frédéric Maupomé,auteur et scénariste de BD. Responsable de la Commission IA de la Ligue des auteurs professionnels
+
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
+
+===
+
+Pour Frédéric Maupomé, "Les IA n’inventent rien : il leur faut plagier la création humaine, en s’inspirant de centaines de millions d’images et métadonnées aspirées automatiquement sur internet."
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+<!-- .slide: data-background-video="img/la-place-de-lia-dans-la-creation_bpFiqGVU.mp4" data-background-size="contain" -->
+
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+### Un droit à l'_opt out_ peu efficace
+
+>Un calvaire ! C'est image par image, il faut prouver qu'on est l'ayant droit, recommencer parfois à chaque copie présente dans la base, (ex. Have i been trained). Et recommencer pour chaque base... Sans preuve d'effet (et l'opt-out n'est pas rétroactif), si on est dans la base,c'est trop tard. Les restrictions mises en place par les entreprise d'IA (par exemple on ne peut pas demander d'image dans le style de Steve mc curry à stable diffusion, il y a un filtre sur son nom) sont facilement contournées (par exemple en écrivant mal les noms).
+
+>Positionnement de la Ligue des auteurs professionnels
+
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
+===
+
+
+Dans le domaine de l’intelligence artificielle (IA), l’opt-out désigne la possibilité pour une personne, une organisation ou un créateur de refuser que ses données, œuvres ou contenus soient utilisés pour l’entraînement, l’évaluation ou le fonctionnement d’un modèle d’IA.
+
+Autrement dit, c’est le droit de dire “non” à l’utilisation de ses données par les systèmes d’IA.
+
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+## Atelier 
+
+Du programme au prompt&nbsp;: comprendre les stratégies de génération de récits à l’heure des LLM
+
+![](img/atelier-prompt.png)<!-- .element: style="width:200px" -->
+
+
+===
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+### Au-delà des industries culturelles et créatives...
+* Des enjeux éthiques : entraînement des données et *digital labour*
+* Des enjeux politiques : nouveaux monopoles, vectofascisme
+* Des enjeux écologiques : coût d'entraînement des modèles (calcul, stockage)
+
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
+
+===
 
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
@@ -244,164 +398,6 @@ Dans son livre enquête *En attendant les robots : enquête sur le travail du c
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
-### "L'IA et l'homo sapiens"
-
->C'est à nous de nous adapter. S'il devient "trop facile" de créer des illustrations et dessins pour une bande dessinée grâce à l'usage de ces nouvelles technologies, alors la valeur de cette création doit se trouver ailleurs. 
-
->Jiri Benovsky, *Mathis ou la Forêt des possibles*
-
-<!-- .element: style="font-size:1.4rem; text-align:right" -->
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-#### *Jésus*, Vincent Ravallec
-
-![](img/jesus.jpeg)<!-- .element: style="width:45%;float:right;margin-right:-1em;" -->
-![](img/jesus-couv.jpeg)<!-- .element: style="width:35%;float:left;margin-right:-1em;" -->
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-![](img/ravallec-lemonde.png)
-
-===
-
-Utilisant les dernières découvertes archéologiques et les acquis de l’exégèse biblique, Jean-Christian Petitfils reconstitue le plus exactement possible cette vie du « Jésus de l’histoire » qui permet de mieux comprendre le « Christ de la foi ».
-
-Ce livre, destiné à un large public, est la version courte de l’ouvrage de référence du même auteur, paru en 2011. Mis en page et présenté sous forme de « récit graphique » par Vincent Ravalec, il a l’originalité d’être la première vie de Jésus illustrée par l’intelligence artificielle.
-
-BDD : que des tableaux de la renaissance
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-Mon sentiment est que nous sommes face à un moment important. Il serait judicieux pour les artistes de s’emparer des potentialités hallucinantes permises par notre civilisation (qui a commencé le jour où l’un de nos ancêtres a trouvé plus pratique de tailler un silex pour s’en faire un outil plutôt que de servir uniquement de sa main, et ma foi, cela a donné ce que nous sommes, pour le pire comme le meilleur). 
-
-<!-- .element: style="width:45%;float:left;margin-left:-1em; font-size:1.4rem; text-align:justify" -->
-
-![](img/ravallec-lemonde.png)<!-- .element: style="width:45%;float:right;margin-right:-1em;" -->
-
-
-===
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-<!-- .slide: data-background-video="img/la-place-de-lia-dans-la-creation_tJIhroM5.mp4" data-background-size="contain" -->
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-
-### La problématique des données & des modèles entraînés
-S'il est vrai que l'on a toujours travaillé de manière outillée, est-ce qu'une IA est un outil comme un autre ? Concrètement, les LLM ou VLM utilisés par les IAG ont été entraînés avec des données protégées par le droit d’auteur. OPenAI le reconnaît lui-même dans une série de publications sur le sujet. 
-
-
-===
-
-S'il est vrai que l'on a toujours travaillé de manière outillée, est-ce qu'une IA est un outils comme un autre ?
-
-Une IAG, de par son modèle, se nourrit des création préexistantes. 
-
-D,où viennent les données du modèle.
-Une IA générative a besoin de modèle : les LLM, dans le cas de la génération de texte, ou les modèles de diffusion pour génération image à partir de texte.
-
-Ces modèles entraînés sont entraînés sur les données numériques. Les vôtres, mais également certaines données produites par des créateurs, et qui sont sous le droit de la propriété intellectuelle. 
-
-Du côté des artistes et créateurs, on craint donc l'accaparement de la propriété intellectuelle, baffouée par les modèles. 
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-
-#### Constituer et entraîner un VML : un geste technique, un geste auctorial ?
-* Constituer son modèle et l'entraîner : la réalité des pionniers
-* Le développement vers des outils grand public menace de faire disparaître la technicité
-
-===
-
-Les modèles vision-langage (VLM) sont des modèles d’intelligence artificielle (IA) qui associent des capacités de vision par ordinateur et de traitement automatique du langage naturel (NLP).
-
-Les VLM apprennent à mapper les relations entre les données textuelles et les données visuelles telles que les images ou les vidéos, ce qui permet à ces modèles de générer du texte à partir d’entrées visuelles ou de comprendre des prompts en langage naturel dans le contexte d’informations visuelles.
-
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-<!-- .slide: data-background-video="img/la-place-de-lia-dans-la-creation_bpFiqGVU.mp4" data-background-size="contain" -->
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-
->En l’état actuel, c’est tout le modèle économique de la création qui est en danger. Si la propriété intellectuelle peut se voir accaparée, comme c’est le cas aujourd’hui, à travers les intelligences artificielles génératrices de contenus, le préjudice est totalement hors de proportion puisqu’il remet en cause la valeur même de la propriété intellectuelle. Les propriétaires de certaines bases de données ou le PDG de Stable Diffusion exposent d’ailleurs clairement leur objectif de nuire au modèle de la propriété intellectuelle.
-
-<!-- .element: style="font-size:1.5rem; text-align:justify" -->
-
-
->Frédéric Maupomé,auteur et scénariste de BD. Responsable de la Commission IA de la Ligue des auteurs professionnels
-
-<!-- .element: style="font-size:1.5rem; text-align:justify" -->
-
-
-===
-
-Pour Frédéric Maupomé, "Les IA n’inventent rien : il leur faut plagier la création humaine, en s’inspirant de centaines de millions d’images et métadonnées aspirées automatiquement sur internet."
-
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-### Un droit à l'_opt out_ peu efficace
-
->Un calvaire ! C'est image par image, il faut prouver qu'on est l'ayant droit, recommencer parfois à chaque copie présente dans la base, (ex. Have i been trained). Et recommencer pour chaque base... Sans preuve d'effet (et l'opt-out n'est pas rétroactif), si on est dans la base,c'est trop tard. Les restrictions mises en place par les entreprise d'IA (par exemple on ne peut pas demander d'image dans le style de Steve mc curry à stable diffusion, il y a un filtre sur son nom) sont facilement contournées (par exemple en écrivant mal les noms).
-
->Positionnement de la Ligue des auteurs professionnels
-
-<!-- .element: style="font-size:1.5rem; text-align:justify" -->
-
-===
-
-
-Dans le domaine de l’intelligence artificielle (IA), l’opt-out désigne la possibilité pour une personne, une organisation ou un créateur de refuser que ses données, œuvres ou contenus soient utilisés pour l’entraînement, l’évaluation ou le fonctionnement d’un modèle d’IA.
-
-Autrement dit, c’est le droit de dire “non” à l’utilisation de ses données par les systèmes d’IA.
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-
-### Vers une nouvelle manière de raconter et d'imaginer des histoires ?
-
-![](img/supafriend-2.png)<!-- .element: style="width:400px" -->
-
-===
-
-Dans l'exemple SupaFriends, on n'a même pas besoin d'accéder au LLM pour constater que le vrai problème du biais se joue au niveau de l'interface.
-
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-## Atelier 
-
-Du programme au prompt&nbsp;: comprendre les stratégies de génération de récits à l’heure des LLM
-
-![](img/atelier-prompt.png)<!-- .element: style="width:200px" -->
-
-
-===
-
-Comparer 3 bots : 
-- supafriends
-- ThierryGPT
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
-### Au-delà des industries culturelles et créatives...
-* Des enjeux éthiques : entraînement des données et *digital labour*
-* Des enjeux politiques : nouveaux monopoles, vectofascisme
-* Des enjeux écologiques : coût d'entraînement des modèles (calcul, stockage)
-
-<!-- .element: style="font-size:1.5rem; text-align:justify" -->
-
-
-===
-
->**Fabrication de chat GPT** (entrainement) : Estimation de 500t d’eCO2 (280 aller-retours entre Paris et NYC en avion)  
-
->**Utilisation de chat GPT** (appel API) : 25t eCO2 par jour (~13 aller-retours entre Paris et NYC en avion)
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
 ![](img/impact-ecolo.png)<!-- .element: style="width:45%;float:right;margin-right:-1em;" -->
 
  En juillet 2025, OpenAI annonçait que ChatGPT recevait 18 milliards de « prompts » (instructions écrites par les utilisateurs) par semaine, pour 700 millions d’utilisateurs – soit 10 % de la population mondiale.
@@ -410,6 +406,10 @@ Comparer 3 bots :
 
 
 ===
+
+>**Fabrication de chat GPT** (entrainement) : Estimation de 500t d’eCO2 (280 aller-retours entre Paris et NYC en avion)  
+
+>**Utilisation de chat GPT** (appel API) : 25t eCO2 par jour (~13 aller-retours entre Paris et NYC en avion)
 
  En juillet 2025, OpenAI annonçait que ChatGPT recevait 18 milliards de « prompts » (instructions écrites par les utilisateurs) par semaine, pour 700 millions d’utilisateurs – soit 10 % de la population mondiale.
 
