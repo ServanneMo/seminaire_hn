@@ -1,5 +1,7 @@
 ## Chercher
 
+Ou comment les techniques de recherche ont modelé les savoirs
+
 ![](img/tumblr_831477713464d1e610ceb66e7e9b17b1_74ee6529_500.webp)
 
 (crédits : *Gohstbusters*, chef-d'oeuvre des années 1990)

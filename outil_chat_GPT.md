@@ -30,7 +30,12 @@ On voit bien ici que la question n’est plus seulement ce qu’est l’IA (de q
 
 >Les acteurs principaux du secteur des agents d’IA sont OpenAI, Google et Anthropic, qui représentaient à eux trois plus de 84 % du secteur mondial au mois de mai 2026. À leurs côtés, on retrouve des entreprises qui sont soit déjà actives et intégrées verticalement, comme Amazon, Microsoft ou Nvidia, soit de nouvelles entreprises spécialisées de l’IA, comme Mistral AI, Perplexity AI ou xAI. 
 
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
+
 >Avis 26-A-05 de l'Autorité de la concurrence (juillet 2026)
+
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
 
 ===
 
@@ -44,7 +49,11 @@ https://www.autoritedelaconcurrence.fr/fr/avis/relatif-au-fonctionnement-concurr
 
 >Initialement conçus comme de simples agents conversationnels, les outils d’IA générative se sont progressivement transformés en agents d’IA. Ces derniers n’exécutent plus simplement des tâches isolées mais sont désormais capables de raisonner, de planifier et d’orchestrer plusieurs tâches en coordonnant d’autres agents d’IA dans une relative autonomie. Les termes « IA agentique » et « agents d’IA » ont été employés pour caractériser ces nouvelles capacités. Selon la Commission européenne, les agents d’IA sont « des applications logicielles conçues pour percevoir et interagir avec un environnement virtuel. Ils fonctionnent de manière autonome, c’est-à-dire sans être directement contrôlés par un humain ».
 
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
 >Avis 26-A-05 de l'Autorité de la concurrence (juillet 2026)
+
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
 
 
 ===
@@ -61,10 +70,16 @@ https://www.autoritedelaconcurrence.fr/fr/avis/relatif-au-fonctionnement-concurr
 
 Et si le problème n'était pas l'"IA", mais plutôt les entreprises qui produisent aujourd'hui les LLM et les outils dans lesquels ces LLM sont implémentés ?
 
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
+
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
 
 Dans le cadre de vos navigations et de vos recheches, vous pouvez croiser et être amenés à utiliser plusieurs outils basés sur des LLM. Ces outils ont des fonctions différentes, gèrent des LLM plus ou moins spécialisés, et invisibilisent plus ou moins ces derniers.
+
+<!-- .element: style="font-size:1.5rem; text-align:justify" -->
+
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 

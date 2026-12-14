@@ -336,18 +336,6 @@ Autrement dit, c’est le droit de dire “non” à l’utilisation de ses donn
 
 §§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
 
-## Atelier 
-
-Du programme au prompt&nbsp;: comprendre les stratégies de génération de récits à l’heure des LLM
-
-![](img/atelier-prompt.png)<!-- .element: style="width:200px" -->
-
-
-===
-
-
-§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
-
 ### Au-delà des industries culturelles et créatives...
 * Des enjeux éthiques : entraînement des données et *digital labour*
 * Des enjeux politiques : nouveaux monopoles, vectofascisme
@@ -499,3 +487,16 @@ Au-delà des effets de fascination - largement influencés par notre imaginaire 
 Olivier Ertzscheid, ["C'est toi le chat"](https://www.educavox.fr/formation/analyse/olivier-ertzscheid-gpt-3-c-est-toi-le-chat)
 
 <!-- .element: style="font-size:1.5rem; text-align:right" -->
+
+
+
+§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§
+
+## Atelier 
+
+Du programme au prompt&nbsp;: comprendre les stratégies de génération de récits à l’heure des LLM
+
+![](img/atelier-prompt.png)<!-- .element: style="width:200px" -->
+
+
+===
